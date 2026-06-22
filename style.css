@@ -1,0 +1,401 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#050511;
+    color:white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    overflow-x:hidden;
+}
+
+
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background-image:
+    radial-gradient(white 1px, transparent 1px);
+    background-size:70px 70px;
+    opacity:.12;
+    z-index:-1;
+}
+
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:30px 10%;
+}
+
+.logo{
+    font-family:'Playfair Display',serif;
+    font-size:40px;
+    color:#c9a7ff;
+}
+
+.logo span{
+    font-size:20px;
+}
+
+nav{
+    display:flex;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#c9a7ff;
+}
+
+.theme{
+    background:none;
+    border:none;
+    color:white;
+    font-size:24px;
+    cursor:pointer;
+}
+
+
+
+.hero{
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 10%;
+}
+
+.hero-text{
+    max-width:600px;
+}
+
+.hero h1{
+    font-family:'Playfair Display',serif;
+    font-size:90px;
+    color:#b58cff;
+}
+
+.hero h2{
+    font-size:28px;
+    font-weight:300;
+    margin-top:10px;
+}
+
+.descricao{
+    margin-top:25px;
+    line-height:1.8;
+    font-size:18px;
+}
+
+.buttons{
+    margin-top:40px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.buttons a{
+    text-decoration:none;
+    color:white;
+    padding:15px 25px;
+    border-radius:30px;
+    background:#7d4dff;
+    transition:.3s;
+}
+
+.buttons a:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 25px #8b5cff;
+}
+
+
+
+.constelacao{
+    width:350px;
+    height:350px;
+    border-radius:50%;
+    position:relative;
+    border:1px solid rgba(181,140,255,.2);
+    background:
+    radial-gradient(circle,
+    rgba(155,92,255,.3),
+    transparent 70%);
+}
+
+.constelacao{
+    position: relative;
+    top: 80px;
+    transform: translateX(100%);
+    right: 350px;
+    width: 350px;
+}
+
+.constelacao img{
+    width: 100%;
+    height: auto;
+    opacity: 0.8;
+}
+
+.estrela{
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    background:white;
+    position:absolute;
+    box-shadow:0 0 15px white;
+}
+
+.e1{
+    top:80px;
+    left:80px;
+}
+
+.e2{
+    top:160px;
+    right:80px;
+}
+
+.e3{
+    bottom:80px;
+    left:150px;
+}
+
+
+
+.sobre,
+.objetivos,
+.habilidades,
+.projetos,
+.jornada,
+.contato{
+
+    padding:120px 10%;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.sobre{
+    display:flex;
+    align-items:center;
+    gap:80px;
+}
+
+
+.foto{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.foto img{
+
+    width:320px;
+    height:320px;
+    border-radius:50%;
+    object-fit:cover;
+    border:3px solid #8b5cff;
+    box-shadow:
+    0 0 50px rgba(139,92,255,.6);
+}
+
+
+.texto{
+    flex:1;
+}
+
+.texto h2,
+.objetivos h2,
+.habilidades h2,
+.projetos h2,
+.jornada h2,
+.contato h2{
+
+    font-size:42px;
+    color:#c9a7ff;
+
+    margin-bottom:30px;
+}
+
+.texto p,
+.objetivos p,
+.contato p{
+
+    line-height:1.9;
+    margin-bottom:20px;
+
+    color:#d8d8d8;
+}
+
+
+
+.container{
+    max-width:900px;
+}
+
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+    margin-top:30px;
+}
+
+.skills div{
+
+    padding:14px 22px;
+
+    border-radius:25px;
+
+    border:1px solid #8b5cff;
+
+    transition:.3s;
+}
+
+.skills div:hover{
+
+    background:#8b5cff;
+
+    transform:translateY(-4px);
+}
+
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+
+    margin-top:40px;
+}
+
+.card{
+
+    background:#11101f;
+
+    border:1px solid #29204b;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    transition:.3s;
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 0 30px rgba(125,77,255,.5);
+}
+
+.card h3{
+
+    color:#c9a7ff;
+
+    margin-bottom:15px;
+}
+
+.card p{
+
+    line-height:1.8;
+    color:#d8d8d8;
+}
+
+.contato{
+
+    text-align:center;
+}
+
+.contato p{
+
+    max-width:700px;
+    margin:0 auto 30px auto;
+}
+
+footer{
+
+    border-top:1px solid #1c1733;
+
+    padding:40px 10%;
+
+    display:flex;
+    justify-content:space-between;
+
+    color:#a8a8a8;
+}
+
+
+body.light{
+
+    background:#f7f4ff;
+    color:#222;
+}
+
+body.light nav a{
+    color:#222;
+}
+
+body.light .card{
+    background:white;
+    color:#222;
+}
+
+body.light .card p{
+    color:#444;
+}
+
+body.light footer{
+    color:#555;
+}
+
+
+
+@media(max-width:900px){
+
+    header{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+        gap:50px;
+        padding-top:50px;
+    }
+
+    .hero h1{
+        font-size:65px;
+    }
+
+    .sobre{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    footer{
+        flex-direction:column;
+        gap:15px;
+        text-align:center;
+    }
+
+}
+
